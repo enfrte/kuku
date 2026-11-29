@@ -2,9 +2,9 @@
   "app": "kuku",
   "kind": "deployed-content",
   "schemaVersion": 1,
-  "contentVersion": 6,
-  "updatedAt": "2026-11-29T13:48:18.898Z",
-  "contentHash": "cd98bc1e",
+  "contentVersion": 7,
+  "updatedAt": "2026-11-29T14:28:05.287Z",
+  "contentHash": "b54b4570",
   "courses": [
     {
       "title": "Finnish",
@@ -2483,6 +2483,216 @@
       "alternativeForeignPhrases": [],
       "createdAt": 1795960098937,
       "updatedAt": 1795960098937
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "A harp is a musical instrument.",
+      "foreignPhrase": "Un arpa es un strumento musical.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436704,
+      "updatedAt": 1795962436704,
+      "id": 413
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "Harps are musical instruments.",
+      "foreignPhrase": "Arpas es strumentos musical.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436705,
+      "updatedAt": 1795962436705,
+      "id": 414
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the Amazon River",
+      "foreignPhrase": "la Rio Amazona",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436706,
+      "updatedAt": 1795962436706,
+      "id": 415
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the Pacific Ocean",
+      "foreignPhrase": "la Mar Pasifica",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436707,
+      "updatedAt": 1795962436707,
+      "id": 416
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the Isle of Skye",
+      "foreignPhrase": "la Isola Skye",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436708,
+      "updatedAt": 1795962436708,
+      "id": 417
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "Harvard University",
+      "foreignPhrase": "la Universia Harvard",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436709,
+      "updatedAt": 1795962436709,
+      "id": 418
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the Ford Foundation",
+      "foreignPhrase": "la Funda Ford",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436710,
+      "updatedAt": 1795962436710,
+      "id": 419
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "King George V",
+      "foreignPhrase": "Re George 5",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436711,
+      "updatedAt": 1795962436711,
+      "id": 420
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "St. James the Elder",
+      "foreignPhrase": "San Jacobo la major",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436712,
+      "updatedAt": 1795962436712,
+      "id": 421
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "Peter the Great",
+      "foreignPhrase": "Piotr la grande",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436713,
+      "updatedAt": 1795962436713,
+      "id": 422
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "my friend Simon",
+      "foreignPhrase": "mea ami Simon",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436714,
+      "updatedAt": 1795962436714,
+      "id": 423
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the word “inverno”",
+      "foreignPhrase": "la parola “inverno”",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436715,
+      "updatedAt": 1795962436715,
+      "id": 424
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the book The Little Prince",
+      "foreignPhrase": "la libro La prinse peti",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436716,
+      "updatedAt": 1795962436716,
+      "id": 425
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "The dictionary is also available as a PDF file.",
+      "foreignPhrase": "La disionario es ance disponable como un fix PDF.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436717,
+      "updatedAt": 1795962436717,
+      "id": 426
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "She was wearing a blue V-necked T-shirt.",
+      "foreignPhrase": "El ia porta un camisa T blu de escota V.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436718,
+      "updatedAt": 1795962436718,
+      "id": 427
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "a producer-director",
+      "foreignPhrase": "un produor-dirijor",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436719,
+      "updatedAt": 1795962436719,
+      "id": 428
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "a printer-scanner",
+      "foreignPhrase": "un primador-scanador",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436720,
+      "updatedAt": 1795962436720,
+      "id": 429
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "the member states",
+      "foreignPhrase": "la statos-membros",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436721,
+      "updatedAt": 1795962436721,
+      "id": 430
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "producer-directors",
+      "foreignPhrase": "produores-dirijores",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436722,
+      "updatedAt": 1795962436722,
+      "id": 431
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "We named him Orion.",
+      "foreignPhrase": "Nos ia nomi el Orion.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436723,
+      "updatedAt": 1795962436723,
+      "id": 432
+    },
+    {
+      "lessonId": 17,
+      "nativePhrase": "I call this shape an obelisk.",
+      "foreignPhrase": "Me nomi esta forma un obelisce.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795962436724,
+      "updatedAt": 1795962436724,
+      "id": 433
     }
   ]
 }
