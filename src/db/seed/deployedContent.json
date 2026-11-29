@@ -2,9 +2,9 @@
   "app": "kuku",
   "kind": "deployed-content",
   "schemaVersion": 1,
-  "contentVersion": 4,
-  "updatedAt": "2026-11-27T06:23:33.855Z",
-  "contentHash": "0669fbb2",
+  "contentVersion": 6,
+  "updatedAt": "2026-11-29T13:48:18.898Z",
+  "contentHash": "cd98bc1e",
   "courses": [
     {
       "title": "Finnish",
@@ -95,7 +95,7 @@
     {
       "title": "Sentences",
       "description": "Learn how Elefen sentences are built: subject, verb, object, complements, prepositional phrases, and clauses. Includes 40 practice sentences.",
-      "tutorial": "# Elefen grammar, ch. 2: Sentences\n\nMost **sentences** in Elefen contain a verb phrase, typically denoting the occurrence of an action. A verb phrase consists of a verb plus any modifiers such as adverbs or prepositional phrases.\n\nMost sentences also contain at least one noun phrase, typically denoting a person or thing. A noun phrase consists of a noun plus any modifiers such as determiners, adjectives, and prepositional phrases.\n\n## Subject and object\n\nThe two most important noun phrases are the **subject** and the **object**. Their exact meaning depends on the choice of verb, but loosely speaking, the subject is the person or thing that carries out the action, and the object is the person or thing that is directly affected by the action.\n\nIn Elefen, the subject always precedes the verb, and the object usually follows:\n\n*   **La gato** xasa **la scural**. – The cat _(subject)_ … chases _(verb)_ … the squirrel _(object)_.\n*   **La xica** gusta **la musica**. – The girl _(subject)_ … likes _(verb)_ … the music _(object)_.\n*   **La can** dormi. – The dog _(subject)_ … sleeps _(verb)_.\n\nIn some cases, for reasons of style or clarity, you may want to place the object of the verb at the beginning of the sentence:\n\n*   **La gatos** me no gusta. – Cats I don’t like. (As for cats, I don’t like them.)\n\nMost verbs require a subject, but [many do not require an object](08-verbs.md).\n\n## Complements\n\nAnother common sentence component is the **complement**. This is an extra description of the subject that can follow verbs like **es** (be), **deveni** (become), **pare** (seem), and **resta** (remain):\n\n*   Computadores es **macinas**. – Computers _(subject)_ … are _(verb)_ … machines _(complement)_.\n*   La aira pare **umida**. – The air _(subject)_ … seems _(verb)_ … damp _(complement)_.\n*   La comeda deveni **fria**. – The food _(subject)_ … becomes _(verb)_ … cold _(complement)_.\n*   La patatas ia resta **calda**. – The potatoes _(subject)_ … stayed _(verb)_ … hot _(complement)_.\n*   Nosa taxe es **reconstrui la mur**. – Our task _(subject)_ … is _(verb)_ … to rebuild the wall _(complement: a nested sentence)_.\n*   La idea es **ce tu canta**. – The idea _(subject)_ … is _(verb)_ … that you sing _(complement: a nested sentence)_.\n\nSome languages also allow the object to have a complement, as in “I find this cheese _disgusting_” or “They elected him _president_”. This type of complement does not occur in Elefen.\n\n## Prepositions\n\nOne other major sentence component is the prepositional phrase, which adds detail to a preceding noun or verb, or to the sentence as a whole:\n\n*   La om ia cade **tra sua seja**. – The man _(subject)_ … fell _(verb)_ … through his chair _(prepositional phrase)_.\n*   **En la note**, la stelas apare. – In the night _(prepositional phrase)_ … the stars _(subject)_ … appear _(verb)_.\n*   Me dona esta poma **a tu**. – I _(subject)_ … give _(verb)_ … this apple _(object)_ … to you _(prepositional phrase)_.\n*   Tu no aspeta **como tua foto**. – You _(subject)_ … don’t look _(verb)_ … like your photo _(prepositional phrase)_.\n\n## Clauses\n\nIn addition to phrases, some sentences contain clauses, which resemble smaller sentences nested within the larger sentence. They can modify noun phrases, verb phrases, or the whole of the larger sentence:\n\n*   La om **ci ia abita asi** ia vade a Paris. – The man who lived here went to Paris.\n*   El va visita en julio, **cuando la clima es bon**. – He will visit in July, when the weather is good.\n*   On no ia permete me a fa la cosas **como me ia desira**. – I wasn’t allowed to do things as I wanted.\n*   Me pensa **ce el es bela**. – I think that she is beautiful.",
+      "tutorial": "# Elefen grammar: Sentences\n\nMost **sentences** in Elefen contain a verb phrase, typically denoting the occurrence of an action. A verb phrase consists of a verb plus any modifiers such as adverbs or prepositional phrases.\n\nMost sentences also contain at least one noun phrase, typically denoting a person or thing. A noun phrase consists of a noun plus any modifiers such as determiners, adjectives, and prepositional phrases.\n\n## Subject and object\n\nThe two most important noun phrases are the **subject** and the **object**. Their exact meaning depends on the choice of verb, but loosely speaking, the subject is the person or thing that carries out the action, and the object is the person or thing that is directly affected by the action.\n\nIn Elefen, the subject always precedes the verb, and the object usually follows:\n\n*   **La gato** xasa **la scural**. – The cat _(subject)_ … chases _(verb)_ … the squirrel _(object)_.\n*   **La xica** gusta **la musica**. – The girl _(subject)_ … likes _(verb)_ … the music _(object)_.\n*   **La can** dormi. – The dog _(subject)_ … sleeps _(verb)_.\n\nIn some cases, for reasons of style or clarity, you may want to place the object of the verb at the beginning of the sentence:\n\n*   **La gatos** me no gusta. – Cats I don’t like. (As for cats, I don’t like them.)\n\nMost verbs require a subject, but [many do not require an object](08-verbs.md).\n\n## Complements\n\nAnother common sentence component is the **complement**. This is an extra description of the subject that can follow verbs like **es** (be), **deveni** (become), **pare** (seem), and **resta** (remain):\n\n*   Computadores es **macinas**. – Computers _(subject)_ … are _(verb)_ … machines _(complement)_.\n*   La aira pare **umida**. – The air _(subject)_ … seems _(verb)_ … damp _(complement)_.\n*   La comeda deveni **fria**. – The food _(subject)_ … becomes _(verb)_ … cold _(complement)_.\n*   La patatas ia resta **calda**. – The potatoes _(subject)_ … stayed _(verb)_ … hot _(complement)_.\n*   Nosa taxe es **reconstrui la mur**. – Our task _(subject)_ … is _(verb)_ … to rebuild the wall _(complement: a nested sentence)_.\n*   La idea es **ce tu canta**. – The idea _(subject)_ … is _(verb)_ … that you sing _(complement: a nested sentence)_.\n\nSome languages also allow the object to have a complement, as in “I find this cheese _disgusting_” or “They elected him _president_”. This type of complement does not occur in Elefen.\n\n## Prepositions\n\nOne other major sentence component is the prepositional phrase, which adds detail to a preceding noun or verb, or to the sentence as a whole:\n\n*   La om ia cade **tra sua seja**. – The man _(subject)_ … fell _(verb)_ … through his chair _(prepositional phrase)_.\n*   **En la note**, la stelas apare. – In the night _(prepositional phrase)_ … the stars _(subject)_ … appear _(verb)_.\n*   Me dona esta poma **a tu**. – I _(subject)_ … give _(verb)_ … this apple _(object)_ … to you _(prepositional phrase)_.\n*   Tu no aspeta **como tua foto**. – You _(subject)_ … don’t look _(verb)_ … like your photo _(prepositional phrase)_.\n\n## Clauses\n\nIn addition to phrases, some sentences contain clauses, which resemble smaller sentences nested within the larger sentence. They can modify noun phrases, verb phrases, or the whole of the larger sentence:\n\n*   La om **ci ia abita asi** ia vade a Paris. – The man who lived here went to Paris.\n*   El va visita en julio, **cuando la clima es bon**. – He will visit in July, when the weather is good.\n*   On no ia permete me a fa la cosas **como me ia desira**. – I wasn’t allowed to do things as I wanted.\n*   Me pensa **ce el es bela**. – I think that she is beautiful.",
       "level": 1,
       "inProduction": 1,
       "courseId": 3,
@@ -103,6 +103,18 @@
       "createdAt": 1795759194554,
       "updatedAt": 1795760597625,
       "id": 16
+    },
+    {
+      "id": 17,
+      "courseId": 3,
+      "title": "Nouns",
+      "description": "Learn Elefen noun plurals, countable and uncountable nouns, gender, noun phrases, and apposition. Includes 40 practice sentences based on the complete chapter examples.",
+      "slug": "nouns",
+      "tutorial": "# Elefen grammar: Nouns\n\nA noun is typically introduced by determiners, and may be followed by adjectives and prepositional phrases, producing a noun phrase. Typical nouns denote physical objects such as people, places, and things, but nouns can also denote more abstract concepts that are grammatically similar.\n\n## Plural\n\nAdding -s to a noun makes it plural. If the singular noun ends in a consonant, -es is added instead. The plural ending does not affect the word’s stress:\n\n*   gato, gatos – cat, cats\n*   om, omes – man, men\n\nAdjectives modifying a noun do not change when the noun is plural. But when an adjective is used as a noun, it can be pluralized:\n\n*   la bones, la males, e la feas – the good, the bad, and the ugly\n*   multe belas – many beauties\n\nSome nouns that are plural in English are singular in Elefen:\n\n*   El regarda un sisor con un binoculo. – He’s looking at a pair of scissors through a pair of binoculars.\n*   On usa un bretela per suporta sua pantalon. – You use suspenders to hold up your pants _(US)_; you use braces to hold up your trousers _(Br)_.\n*   Me ia compra esta oculo de sol en Nederland. – I bought these sunglasses in the Netherlands.\n\n## Countable and uncountable nouns\n\nLike many languages, Elefen distinguishes countable and uncountable nouns. A countable noun (or “count noun”) can be modified by a number, and can accept the plural -s. Typical countable nouns represent objects that are clearly individual entities, such as houses, cats, and thoughts. For example:\n\n*   un auto; la autos; cuatro autos – a car; the cars; four cars\n*   un gato; multe gatos; un milion gatos – a cat; many cats; a million cats\n\nBy contrast, uncountable nouns (sometimes called “mass nouns”) do not normally accept the plural -s. Uncountable nouns typically denote masses that have no clear individuality, such as liquids (water, juice), powders (sugar, sand), substances (metal, wood), or abstract qualities (elegance, slowness). When they are modified by a number or other quantity word, a unit of measure is often added for clarity. For example:\n\n*   la acua; alga acua; tre tases de acua – the water; some water; three cups of water\n*   lenio; multe lenio; du pesos de lenio – wood; a lot of wood; two pieces of wood\n\nHowever, uncountable nouns can be used in a countable manner. They then denote particular examples or instances:\n\n*   Du cafes, per favore. – Two coffees, please.\n*   Me ia proba multe cesos. – I’ve tasted many cheeses.\n*   On no pote compara la belias de Paris e Venezia. – You can’t compare the beauties of Paris and Venice.\n\n## Gender\n\nNouns do not normally indicate their gender. To distinguish the sexes, the adjectives mas and fema are used:\n\n*   un cavalo mas – a male horse, a stallion\n*   un cavalo fema – a female horse, a mare\n\nBut there are a few words for family relations that mark females with -a and males with -o:\n\n*   ava, avo – grandmother, grandfather\n*   fia, fio – daughter, son\n*   neta, neto – granddaughter, grandson\n*   sobrina, sobrino – niece, nephew\n*   sposa, sposo – wife, husband\n*   tia, tio – aunt, uncle\n*   xica, xico – girl, boy\n\nThere are also a few pairs that use different words for the two sexes:\n\n*   dama, cavalor – dame, knight\n*   diva, dio – goddess, god\n*   fem, om – woman, man\n*   madre, padre – mother, father\n*   rea, re – queen, king\n*   seniora, senior – lady, Mrs; gentleman, Mr\n*   sore, frate – sister, brother\n\nThe rare suffix -esa forms the female variants of a few historical social roles:\n\n*   abade, abadesa – abbot, abbess\n*   baron, baronesa – baron, baroness\n*   conte, contesa – count, countess\n*   duxe, duxesa – duke, duchess\n*   imperor, imperoresa – emperor, empress\n*   marci, marcesa – marquess, marchioness\n*   prinse, prinsesa – prince, princess\n*   tsar, tsaresa – czar, czarina\n\n## Noun phrases\n\nA noun phrase consists of a noun and its modifiers: determiners, which precede the noun, and adjectives and prepositional phrases, which follow it.\n\nThe two most important noun phrases in a sentence are the subject and the object. The subject precedes the verb, and the object follows the verb. Other noun phrases are normally introduced by prepositions to clarify their function.\n\nA noun phrase must normally contain a determiner – perhaps just the plural marker -s. But this rule does not apply to proper nouns, to the names of weekdays, months, and languages, and to uncountable nouns:\n\n*   Desembre es calda en Australia. – December is warm in Australia.\n*   Nederlandes es mea lingua orijinal. – Dutch is my original language.\n*   Me gusta pan. – I like bread.\n\nThe rule is also often relaxed when the noun phrase follows a preposition, particularly in fixed expressions:\n\n*   El es la comandor de polisia. – He is the chief of police.\n*   Me no gusta come bur de aracide. – I don’t like eating peanut butter.\n*   Nos vade a scola. – We are going to school.\n*   Acel es un problem sin solve en matematica. – That is an unsolved problem in mathematics.\n*   Un virgula pare nesesada per claria. – A comma seems necessary for clarity.\n\nAn adjective or determiner can be modified by a preceding adverb. Because adverbs look like adjectives, multiple adjectives are normally separated by commas or e. In speech, intonation makes the difference clear:\n\n*   Sola un poma multe putrida ia resta. – Only a very rotten apple remained.\n*   Me ia encontra un fem bela intelijente. – I met a beautifully intelligent woman.\n*   Me ia encontra un fem bela, joven, e intelijente. – I met a beautiful, young, and intelligent woman.\n\nSometimes a noun is just a token for any member of its class. In such cases, it makes little difference whether la or un is used, or whether the noun is plural or singular:\n\n*   La arpa es un strumento musical. – The harp is a musical instrument.\n*   Un arpa es un strumento musical. – A harp is a musical instrument.\n*   Arpas es strumentos musical. – Harps are musical instruments.\n\nA pronoun is a special case of a noun phrase. Pronouns cannot normally be modified.\n\n## Apposition\n\nTwo noun phrases are said to be in apposition when one directly follows the other and both refer to the same entity. In most cases, the second phrase _identifies_ the entity:\n\n*   la Rio Amazona – the Amazon River\n*   la Mar Pasifica – the Pacific Ocean\n*   la Isola Skye – the Isle of Skye\n*   la Universia Harvard – Harvard University\n*   la Funda Ford – the Ford Foundation\n*   Re George 5 – King George V\n*   San Jacobo la major – St. James the Elder\n*   Piotr la grande – Peter the Great\n*   mea ami Simon – my friend Simon\n*   la parola “inverno” – the word “inverno”\n*   la libro La prinse peti – the book _The Little Prince_\n\nAcronyms and single letters can directly follow a noun to modify it:\n\n*   La disionario es ance disponable como un fix PDF. – The dictionary is also available as a PDF file.\n*   El ia porta un camisa T blu de escota V. – She was wearing a blue V-necked T-shirt.\n\nOccasionally, two nouns apply equally to an object or person. In these cases, the nouns are joined by a hyphen:\n\n*   un produor-dirijor – a producer-director\n*   un primador-scanador – a printer-scanner\n\nIn all cases, the plural -s or -es is applied to both nouns:\n\n*   la statos-membros – the member states\n*   produores-dirijores – producer-directors\n\nA special case involves the verb nomi (name):\n\n*   Nos ia nomi el Orion. – We named him Orion.\n*   Me nomi esta forma un obelisce. — I call this shape an obelisk.\n",
+      "level": 1,
+      "inProduction": 1,
+      "createdAt": 1795958918921,
+      "updatedAt": 1795960098898
     }
   ],
   "questions": [
@@ -2071,6 +2083,406 @@
       "createdAt": 1795759194593,
       "updatedAt": 1795759194593,
       "id": 372
+    },
+    {
+      "id": 373,
+      "lessonId": 17,
+      "nativePhrase": "Cat, cats",
+      "foreignPhrase": "gato, gatos",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098898,
+      "updatedAt": 1795960098898
+    },
+    {
+      "id": 374,
+      "lessonId": 17,
+      "nativePhrase": "Man, men",
+      "foreignPhrase": "om, omes",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098899,
+      "updatedAt": 1795960098899
+    },
+    {
+      "id": 375,
+      "lessonId": 17,
+      "nativePhrase": "The good, the bad, and the ugly",
+      "foreignPhrase": "la bones, la males, e la feas",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098900,
+      "updatedAt": 1795960098900
+    },
+    {
+      "id": 376,
+      "lessonId": 17,
+      "nativePhrase": "Many beauties",
+      "foreignPhrase": "multe belas",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098901,
+      "updatedAt": 1795960098901
+    },
+    {
+      "id": 377,
+      "lessonId": 17,
+      "nativePhrase": "He is looking at a pair of scissors through binoculars.",
+      "foreignPhrase": "El regarda un sisor con un binoculo.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098902,
+      "updatedAt": 1795960098902
+    },
+    {
+      "id": 378,
+      "lessonId": 17,
+      "nativePhrase": "You use suspenders to hold up your pants.",
+      "foreignPhrase": "On usa un bretela per suporta sua pantalon.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098903,
+      "updatedAt": 1795960098903
+    },
+    {
+      "id": 379,
+      "lessonId": 17,
+      "nativePhrase": "I bought these sunglasses in the Netherlands.",
+      "foreignPhrase": "Me ia compra esta oculo de sol en Nederland.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098904,
+      "updatedAt": 1795960098904
+    },
+    {
+      "id": 380,
+      "lessonId": 17,
+      "nativePhrase": "A car; the cars; four cars",
+      "foreignPhrase": "un auto; la autos; cuatro autos",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098905,
+      "updatedAt": 1795960098905
+    },
+    {
+      "id": 381,
+      "lessonId": 17,
+      "nativePhrase": "A cat; many cats; a million cats",
+      "foreignPhrase": "un gato; multe gatos; un milion gatos",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098906,
+      "updatedAt": 1795960098906
+    },
+    {
+      "id": 382,
+      "lessonId": 17,
+      "nativePhrase": "The water; some water; three cups of water",
+      "foreignPhrase": "la acua; alga acua; tre tases de acua",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098907,
+      "updatedAt": 1795960098907
+    },
+    {
+      "id": 383,
+      "lessonId": 17,
+      "nativePhrase": "Wood; a lot of wood; two pieces of wood",
+      "foreignPhrase": "lenio; multe lenio; du pesos de lenio",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098908,
+      "updatedAt": 1795960098908
+    },
+    {
+      "id": 384,
+      "lessonId": 17,
+      "nativePhrase": "Two coffees, please.",
+      "foreignPhrase": "Du cafes, per favore.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098909,
+      "updatedAt": 1795960098909
+    },
+    {
+      "id": 385,
+      "lessonId": 17,
+      "nativePhrase": "I have tasted many cheeses.",
+      "foreignPhrase": "Me ia proba multe cesos.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098910,
+      "updatedAt": 1795960098910
+    },
+    {
+      "id": 386,
+      "lessonId": 17,
+      "nativePhrase": "You can't compare the beauties of Paris and Venice.",
+      "foreignPhrase": "On no pote compara la belias de Paris e Venezia.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098911,
+      "updatedAt": 1795960098911
+    },
+    {
+      "id": 387,
+      "lessonId": 17,
+      "nativePhrase": "A male horse, a stallion",
+      "foreignPhrase": "un cavalo mas",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098912,
+      "updatedAt": 1795960098912
+    },
+    {
+      "id": 388,
+      "lessonId": 17,
+      "nativePhrase": "A female horse, a mare",
+      "foreignPhrase": "un cavalo fema",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098913,
+      "updatedAt": 1795960098913
+    },
+    {
+      "id": 389,
+      "lessonId": 17,
+      "nativePhrase": "Grandmother, grandfather",
+      "foreignPhrase": "ava, avo",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098914,
+      "updatedAt": 1795960098914
+    },
+    {
+      "id": 390,
+      "lessonId": 17,
+      "nativePhrase": "Daughter, son",
+      "foreignPhrase": "fia, fio",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098915,
+      "updatedAt": 1795960098915
+    },
+    {
+      "id": 391,
+      "lessonId": 17,
+      "nativePhrase": "Granddaughter, grandson",
+      "foreignPhrase": "neta, neto",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098916,
+      "updatedAt": 1795960098916
+    },
+    {
+      "id": 392,
+      "lessonId": 17,
+      "nativePhrase": "Niece, nephew",
+      "foreignPhrase": "sobrina, sobrino",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098917,
+      "updatedAt": 1795960098917
+    },
+    {
+      "id": 393,
+      "lessonId": 17,
+      "nativePhrase": "Wife, husband",
+      "foreignPhrase": "sposa, sposo",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098918,
+      "updatedAt": 1795960098918
+    },
+    {
+      "id": 394,
+      "lessonId": 17,
+      "nativePhrase": "Aunt, uncle",
+      "foreignPhrase": "tia, tio",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098919,
+      "updatedAt": 1795960098919
+    },
+    {
+      "id": 395,
+      "lessonId": 17,
+      "nativePhrase": "Girl, boy",
+      "foreignPhrase": "xica, xico",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098920,
+      "updatedAt": 1795960098920
+    },
+    {
+      "id": 396,
+      "lessonId": 17,
+      "nativePhrase": "Woman, man",
+      "foreignPhrase": "fem, om",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098921,
+      "updatedAt": 1795960098921
+    },
+    {
+      "id": 397,
+      "lessonId": 17,
+      "nativePhrase": "Mother, father",
+      "foreignPhrase": "madre, padre",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098922,
+      "updatedAt": 1795960098922
+    },
+    {
+      "id": 398,
+      "lessonId": 17,
+      "nativePhrase": "Queen, king",
+      "foreignPhrase": "rea, re",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098923,
+      "updatedAt": 1795960098923
+    },
+    {
+      "id": 399,
+      "lessonId": 17,
+      "nativePhrase": "Lady; gentleman",
+      "foreignPhrase": "seniora, senior",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098924,
+      "updatedAt": 1795960098924
+    },
+    {
+      "id": 400,
+      "lessonId": 17,
+      "nativePhrase": "Sister, brother",
+      "foreignPhrase": "sore, frate",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098925,
+      "updatedAt": 1795960098925
+    },
+    {
+      "id": 401,
+      "lessonId": 17,
+      "nativePhrase": "December is warm in Australia.",
+      "foreignPhrase": "Desembre es calda en Australia.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098926,
+      "updatedAt": 1795960098926
+    },
+    {
+      "id": 402,
+      "lessonId": 17,
+      "nativePhrase": "Dutch is my original language.",
+      "foreignPhrase": "Nederlandes es mea lingua orijinal.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098927,
+      "updatedAt": 1795960098927
+    },
+    {
+      "id": 403,
+      "lessonId": 17,
+      "nativePhrase": "I like bread.",
+      "foreignPhrase": "Me gusta pan.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098928,
+      "updatedAt": 1795960098928
+    },
+    {
+      "id": 404,
+      "lessonId": 17,
+      "nativePhrase": "He is the chief of police.",
+      "foreignPhrase": "El es la comandor de polisia.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098929,
+      "updatedAt": 1795960098929
+    },
+    {
+      "id": 405,
+      "lessonId": 17,
+      "nativePhrase": "I don't like eating peanut butter.",
+      "foreignPhrase": "Me no gusta come bur de aracide.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098930,
+      "updatedAt": 1795960098930
+    },
+    {
+      "id": 406,
+      "lessonId": 17,
+      "nativePhrase": "We are going to school.",
+      "foreignPhrase": "Nos vade a scola.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098931,
+      "updatedAt": 1795960098931
+    },
+    {
+      "id": 407,
+      "lessonId": 17,
+      "nativePhrase": "That is an unsolved problem in mathematics.",
+      "foreignPhrase": "Acel es un problem sin solve en matematica.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098932,
+      "updatedAt": 1795960098932
+    },
+    {
+      "id": 408,
+      "lessonId": 17,
+      "nativePhrase": "A comma seems necessary for clarity.",
+      "foreignPhrase": "Un virgula pare nesesada per claria.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098933,
+      "updatedAt": 1795960098933
+    },
+    {
+      "id": 409,
+      "lessonId": 17,
+      "nativePhrase": "Only a very rotten apple remained.",
+      "foreignPhrase": "Sola un poma multe putrida ia resta.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098934,
+      "updatedAt": 1795960098934
+    },
+    {
+      "id": 410,
+      "lessonId": 17,
+      "nativePhrase": "I met a beautifully intelligent woman.",
+      "foreignPhrase": "Me ia encontra un fem bela intelijente.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098935,
+      "updatedAt": 1795960098935
+    },
+    {
+      "id": 411,
+      "lessonId": 17,
+      "nativePhrase": "I met a beautiful, young, and intelligent woman.",
+      "foreignPhrase": "Me ia encontra un fem bela, joven, e intelijente.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098936,
+      "updatedAt": 1795960098936
+    },
+    {
+      "id": 412,
+      "lessonId": 17,
+      "nativePhrase": "The harp is a musical instrument.",
+      "foreignPhrase": "La arpa es un strumento musical.",
+      "alternativeNativePhrases": [],
+      "alternativeForeignPhrases": [],
+      "createdAt": 1795960098937,
+      "updatedAt": 1795960098937
     }
   ]
 }
