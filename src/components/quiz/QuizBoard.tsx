@@ -135,7 +135,7 @@ export function QuizBoard({
 
   return (
     <div className="pb-5">
-      <div className="d-flex align-items-center gap-2 mb-3">
+      <div className="d-flex align-items-center gap-2 mb-2">
         <Link to={backTo} className="btn btn-link px-0 text-dark" aria-label="Exit lesson">
           <i className="bi bi-x-lg" aria-hidden="true" />
         </Link>

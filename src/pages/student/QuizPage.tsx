@@ -56,7 +56,7 @@ export function QuizPage() {
 
   return (
     <div>
-      <div className="d-flex flex-wrap align-items-start justify-content-between gap-2 mb-3">
+      <div className="d-flex flex-wrap align-items-start justify-content-between gap-2 mb-2">
         <div>
           <Link to={backTo} className="btn btn-link px-0">
             <i className="bi bi-arrow-left me-1" aria-hidden="true" />

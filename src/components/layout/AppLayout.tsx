@@ -5,7 +5,7 @@ export function AppLayout() {
   return (
     <div className="min-vh-100 d-flex flex-column">
       <Navbar />
-      <main className="container app-container py-4 flex-grow-1">
+      <main className="container app-container py-3 flex-grow-1">
         <Outlet />
       </main>
       <footer className="border-top bg-white py-3">
