@@ -7,10 +7,12 @@ Access the skill in @.opencode/skills/elefen-reference/SKILL.md
 We are going to make a elefen course. 
 Use the file structure in .opencode/skills/elefen-reference/references/grammar to create a lesson for each file. So the lessons will be; Sentences, Nouns, Determiners, etc...
 Use the contents of each file verbatim as the data for the lesson tutorial. You can remove any markdown anchor links when making the lesson tutorial, but keep the text.
-Use all the sentences in the tutorial for the equivalent lesson. 
+Use **all** the sentences in the tutorial for the equivalent lesson. 
 
-Do not create the whole course. Currently, the first lesson has been created, which is based on @.opencode/skills/elefen-reference/references/grammar/04-determiners.md 
-The lesson you will now create is based on @.opencode/skills/elefen-reference/references/grammar/03-nouns.md
+The first lessons have been created, which is based on @.opencode/skills/elefen-reference/references/grammar/02-sentences.md and @.opencode/skills/elefen-reference/references/grammar/03-nouns.md
+Create the rest of the course using the remaining chapters in @.opencode/skills/elefen-reference/references/grammar
 
 Use the data format in @src/db/seed/deployedContent.json as knowledge base to create the course and lesson. 
 The ISO 639-3 code is: "lfn" There are no ISO 639-1 / 639-2 codes assigned
+
+Ask questions if the instructions are unclear.
